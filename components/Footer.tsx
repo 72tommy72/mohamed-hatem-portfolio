@@ -26,7 +26,7 @@ const PROFILES: { label: string; href: string; Icon: IconType; color: string }[]
   { label: "GitHub", href: "https://github.com/72tommy72", Icon: SiGithub, color: CREAM },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/mohamed-hatem-661383346/",
+    href: "https://www.linkedin.com/in/mohamedhatem-dev",
     Icon: FaLinkedin,
     color: CREAM,
   },

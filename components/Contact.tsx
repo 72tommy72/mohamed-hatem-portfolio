@@ -67,7 +67,7 @@ const CHANNELS: Channel[] = [
   {
     label: "LinkedIn",
     value: "Mohamed Hatem",
-    href: "https://www.linkedin.com/in/mohamed-hatem-661383346/",
+    href: "https://www.linkedin.com/in/mohamedhatem-dev",
     Icon: FaLinkedin,
     color: CREAM,
   },

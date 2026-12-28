@@ -59,7 +59,7 @@ export default function Header() {
 
         <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-medium">
           <a
-            href="https://www.linkedin.com/in/mohamed-hatem-661383346/"
+            href="https://www.linkedin.com/in/mohamedhatem-dev"
             className="group inline-flex min-h-11 items-center"
           >
             <span className="bg-[#B7E4B0] px-1.5 py-px text-[#101712] group-hover:bg-[#CDEDC7]">linkedin ↗</span>

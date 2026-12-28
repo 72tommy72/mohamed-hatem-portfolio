@@ -13,7 +13,7 @@ const FRONT = ["Next.js", "React", "Tailwind", "TypeScript"];
 const BACK = ["Node.js", "NestJS", "PostgreSQL", "MongoDB"];
 
 const PROFILES = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/mohamed-hatem-661383346/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/mohamedhatem-dev" },
   { label: "GitHub", href: "https://github.com/72tommy72" },
   { label: "WhatsApp", href: "https://wa.me/201556664949" },
   { label: "CV", href: CV_HREF },
