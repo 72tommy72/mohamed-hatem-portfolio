@@ -38,16 +38,24 @@ site can be explained later.
 - The LinkedIn row showed the raw handle `in/mohamed-hatem-661383346`. It now reads
   `Mohamed Hatem`; the link itself is unchanged.
 
+**Egycash experience figures (29 December)**
+- The stat strip under "in production" carried wrong numbers. It now reads 10 modules,
+  227 vehicles, 1,869 users, 3,476 ATMs, which is what he gave. The module line still lists
+  five module names under the 10, kept as examples of what the platform covers.
+
 **Project images, second pass**
 - Replaced the sign-in and landing captures with screens from inside the apps, at 1440 wide
   and cropped 16:10 from the top left: Glow's shop grid, STUDIO's "Shop All" catalogue,
   Paprika's branch menu with dish cards, and MedRecords' clinical workspace with today's
   appointments (entered through /sign-in, "As doctor").
 - Academy keeps its course-catalogue screenshot, as he asked.
-- SaaS Billing, Wasl and Anemia Check keep their current captures: their deployed builds do
-  not complete a sign-in or sign-up from the browser yet (SaaS is a stale bundle that drops
-  the session cookie; Wasl and Anemia fail the same way silently). Recapture after those
-  deploys are fixed.
+- Anemia Check now shows a finished screening report from inside the app: photo checked,
+  "No signs of anemia detected", 99% confidence, anemia score 1%, saved to history. Captured
+  signed in as the owner's own demo account, English UI. The test photo was a Creative
+  Commons close-up of a conjunctiva from Wikimedia Commons.
+- SaaS Billing and Wasl keep their current captures: their deployed builds do not complete a
+  sign-in from the browser yet (SaaS is a stale bundle that drops the session cookie; Wasl
+  fails the same way silently). Recapture after those deploys are fixed.
 
 **More on GitHub**
 - The `FoodOrderingApp` link pointed at a repo that does not exist. It now points at

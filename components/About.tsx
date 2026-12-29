@@ -12,10 +12,10 @@
 type Stat = { value: string; label: string; detail: string };
 
 const STATS: Stat[] = [
-  { value: "209", label: "Vehicles", detail: "in the fleet registry" },
-  { value: "4", label: "Depots", detail: "on one shared system" },
-  { value: "2,500", label: "ATMs", detail: "on the operation's service routes" },
-  { value: "5", label: "Modules", detail: "registry, drivers, violations, licenses, reports" },
+  { value: "10", label: "Modules", detail: "registry, drivers, violations, licenses, reports" },
+  { value: "227", label: "Vehicles", detail: "in the fleet registry" },
+  { value: "1,869", label: "Users", detail: "on one shared system" },
+  { value: "3,476", label: "ATMs", detail: "on the operation's service routes" },
 ];
 
 // Class names are written out in full so Tailwind can find them.
