@@ -80,8 +80,9 @@ export default function About() {
               <span className={BRACE}>{"{ "}</span>Why full stack?<span className={BRACE}>{" }"}</span>
             </h3>
             <p className={BODY}>
-              [In your own words, 2–3 lines: why you like owning a feature end to end — from the screen people
-              click to the data behind it.]
+              I like owning a feature from the screen people click to the data behind it. At Egycash that meant
+              building both sides of a fleet platform operators use in Arabic every day, so when something breaks I
+              follow it from the UI down to the query instead of waiting on anyone.
             </p>
             <div className="flex flex-col gap-2.5 border-t border-[#2C3A31] pt-2">
               <p className={OVERLINE}>Education</p>
