@@ -108,6 +108,16 @@ const GROUPS: Group[] = [
         code: "https://github.com/72tommy72/studio-store",
       },
       {
+        title: "Mawid",
+        description:
+          "Arabic-first booking platform. A customer finds a provider, picks a slot from that provider's own calendar and books it; providers run their services, working hours and day; admins oversee users, bookings and reports.",
+        image: "/projects/mawid.webp",
+        badge: FULL_STACK,
+        tech: ["React", "Tailwind", "Express", "Prisma", "PostgreSQL"],
+        primary: { label: "Live demo", href: "https://mawid-web-phi.vercel.app" },
+        code: "https://github.com/72tommy72/mawid-booking",
+      },
+      {
         title: "Academy",
         description:
           "Arabic course platform. Catalogue by category, lessons and instructors, enrolment and certificates, with a student side, an instructor studio and an admin console.",
