@@ -13,7 +13,7 @@ import Image from "next/image";
 
 // Link to your CV, e.g. put the PDF in public/ and use "/Mohamed-Hatem-CV.pdf".
 // The same placeholder as CV_HREF in Hero.tsx and Contact.tsx.
-const CV_HREF = "#";
+const CV_HREF = "/Mohamed-Hatem-CV.pdf";
 
 const SECTIONS = [
   { label: "Home", href: "#top" },
@@ -78,6 +78,8 @@ export default function Header() {
           </a>
           <a
             href={CV_HREF}
+            target="_blank"
+            rel="noreferrer"
             className="inline-flex min-h-11 items-center text-[#F4EEDC] hover:text-[#B7E4B0]"
           >
             cv ↓

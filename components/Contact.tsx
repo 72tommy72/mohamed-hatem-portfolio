@@ -41,7 +41,7 @@ const STILL_AT = 0.45;
 const CONTACT_ENDPOINT = process.env.NEXT_PUBLIC_CONTACT_ENDPOINT ?? "";
 
 // Link to your CV, e.g. put the PDF in public/ and use "/Mohamed-Hatem-CV.pdf".
-const CV_HREF = "#";
+const CV_HREF = "/Mohamed-Hatem-CV.pdf";
 
 const EMAIL = "mohamed27hatemm@gmail.com";
 const CREAM = "#F4EEDC"; // logos whose brand color is too dark for the tiles

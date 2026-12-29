@@ -7,7 +7,7 @@
  */
 
 // Link to your CV, e.g. put the PDF in public/ and use "/Mohamed-Hatem-CV.pdf".
-const CV_HREF = "#";
+const CV_HREF = "/Mohamed-Hatem-CV.pdf";
 
 const FRONT = ["Next.js", "React", "Tailwind", "TypeScript"];
 const BACK = ["Node.js", "NestJS", "PostgreSQL", "MongoDB"];
@@ -73,6 +73,8 @@ export default function Hero() {
                   </p>
                   <a
                     href={CV_HREF}
+                    target="_blank"
+                    rel="noreferrer"
                     className="inline-flex min-h-12 items-center gap-2 bg-[#101712] px-5 text-[15px] font-semibold text-[#B7E4B0] hover:text-[#F4EEDC]"
                   >
                     Download CV ↓
