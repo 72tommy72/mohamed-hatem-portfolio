@@ -92,7 +92,7 @@ export default function Hero() {
                     className="flex flex-wrap gap-x-5 text-[13px] font-bold uppercase tracking-[0.06em]"
                   >
                     {PROFILES.map(({ label, href }) => (
-                      <a key={label} href={href} className="inline-flex min-h-11 items-center hover:text-[#B7E4B0]">
+                      <a key={label} href={href} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center hover:text-[#B7E4B0]">
                         {label}
                         <span aria-hidden="true">&nbsp;▸</span>
                       </a>

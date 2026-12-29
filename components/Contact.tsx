@@ -310,7 +310,7 @@ export default function Contact() {
             {CHANNELS.map((channel) => (
               <ChannelCard key={channel.label} {...channel} />
             ))}
-            <a href={CV_HREF} className={`${BUTTON_LINE} justify-center`}>
+            <a href={CV_HREF} target="_blank" rel="noreferrer" className={`${BUTTON_LINE} justify-center`}>
               Download CV ↓
             </a>
           </div>
