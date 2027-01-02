@@ -69,6 +69,8 @@ type Project = {
   image: string;
   badge: { label: string; color: string };
   tech: string[];
+  /** Real build stages, from the earlier repo's date to this one. Omitted when the project has no earlier stage. */
+  stage?: string;
   /** Omitted when there is no live URL: the card then shows Code only. */
   primary?: { label: string; href: string };
   code: string;
@@ -111,6 +113,7 @@ const GROUPS: Group[] = [
         title: "Mawid",
         description:
           "Arabic-first booking platform. A customer finds a provider, picks a slot from that provider's own calendar and books it; providers run their services, working hours and day; admins oversee users, bookings and reports.",
+        stage: "Backend Jul 2025 → full stack Dec 2026",
         image: "/projects/mawid.webp",
         badge: FULL_STACK,
         tech: ["React", "Tailwind", "Express", "Prisma", "PostgreSQL"],
@@ -121,6 +124,7 @@ const GROUPS: Group[] = [
         title: "Academy",
         description:
           "Arabic course platform. Catalogue by category, lessons and instructors, enrolment and certificates, with a student side, an instructor studio and an admin console.",
+        stage: "Backend Oct 2025 → full stack Dec 2026",
         image: "/projects/academy.webp",
         badge: FULL_STACK,
         tech: ["React", "NestJS", "TypeORM", "PostgreSQL"],
@@ -131,6 +135,7 @@ const GROUPS: Group[] = [
         title: "Paprika",
         description:
           "Restaurant ordering, followed to the door. Customer, restaurant and driver roles share one system, with delivery or pickup and two-way ratings.",
+        stage: "Backend Jul 2025 → full stack Dec 2026",
         image: "/projects/paprika.webp",
         badge: FULL_STACK,
         tech: ["React", "Express", "MongoDB"],
@@ -141,6 +146,7 @@ const GROUPS: Group[] = [
         title: "MedRecords",
         description:
           "Clinic records with a patient app, a doctor workspace and a staff console. Visits, lab and imaging results, invoices, an audit log, and prescriptions printed as A4 with QR verification.",
+        stage: "Backend Sep 2025 → full stack Dec 2026",
         image: "/projects/medical-records.webp",
         badge: FULL_STACK,
         tech: ["NestJS", "MongoDB", "JWT", "Tailwind"],
@@ -170,6 +176,7 @@ const GROUPS: Group[] = [
         title: "Anemia Check",
         description:
           "Upload a lower-eyelid photo and get an anemia screening result. My graduation project.",
+        stage: "Graduation project 2024 → rebuilt 2026",
         image: "/projects/anemia-check.webp",
         badge: { label: "Grade A", color: CREAM },
         tech: ["React", "Express", "MongoDB"],
@@ -205,7 +212,7 @@ function TechPill({ name }: { name: string }) {
 }
 
 function ProjectCard({ project }: { project: Project }) {
-  const { title, description, image, badge, tech, primary, code } = project;
+  const { title, description, image, badge, tech, stage, primary, code } = project;
 
   const shot = (
     <>
@@ -242,6 +249,9 @@ function ProjectCard({ project }: { project: Project }) {
       <div className="flex flex-1 flex-col gap-2.5 p-[18px] pb-5">
         <h3 className="text-[1.2rem] font-extrabold leading-tight text-[#B7E4B0]">{title}</h3>
         <p className="text-[14.5px] leading-normal text-[#A9B3A6]">{description}</p>
+        {stage ? (
+          <p className="font-mono text-[11.5px] leading-snug text-[#7F8B7E]">{stage}</p>
+        ) : null}
         <ul className="flex flex-wrap gap-1.5">
           {tech.map((name) => (
             <TechPill key={name} name={name} />
@@ -272,7 +282,7 @@ export default function Projects() {
             Featured projects
           </h2>
           <p className="max-w-[38em] text-[#A9B3A6]">
-            Full stack apps with a React front on my own API. The code is one click away.
+            Full stack apps with a React front on my own API, each built in stages.
           </p>
         </header>
 
@@ -293,12 +303,6 @@ export default function Projects() {
 
         <p className="flex flex-wrap items-center justify-center gap-x-5 text-sm">
           <span className="font-mono text-xs text-[#7F8B7E]">More on GitHub</span>
-          <a
-            href="https://github.com/72tommy72/food-ordering"
-            className="inline-flex min-h-11 items-center text-[#A9B3A6] hover:text-[#F4EEDC]"
-          >
-            food-ordering ↗
-          </a>
           <a
             href="https://github.com/72tommy72"
             className="inline-flex min-h-11 items-center text-[#B7E4B0] hover:text-[#F4EEDC]"
